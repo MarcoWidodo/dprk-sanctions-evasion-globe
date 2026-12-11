@@ -34,3 +34,7 @@ node scripts/build-metrics.js
 ## Broker rank
 
 Broker rank is betweenness centrality: how often an actor lies on the shortest path between two other actors, over the actor-to-actor links. It's our own measure, unweighted, and not RAND's weighted subgroup betweenness.
+
+## Sources and license
+
+The dataset is derived from RAND's coding of UN Panel of Experts reports (2010–2022) and C4ADS's Sanctions Explorer; cite those sources and check their terms before reusing the data. The code is released under the [MIT License](LICENSE). Part of [marcowidodo.com](https://marcowidodo.com/#projects).
